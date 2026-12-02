@@ -2,11 +2,13 @@
 <html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ОПАМ — тренувальний тест</title>
 <style>
 :root{font-family:Arial,system-ui,sans-serif;color:#28323b;background:#f4f5f7;font-size:16px}*{box-sizing:border-box}body{margin:0}header{background:#fff;border-bottom:1px solid #dce0e4;padding:18px 5%;display:flex;align-items:center;gap:20px}.brand{font-weight:700;color:#0f6cbf;font-size:22px}.tag{margin-left:auto;color:#637381;font-size:14px}main{max-width:1320px;margin:auto;padding:30px 28px 60px}.crumb{color:#647481;font-size:14px;margin:0 0 20px}h1{font-size:30px;font-weight:600;margin:0 0 10px}h2{font-size:22px;margin-top:0}.sub{color:#566676;line-height:1.6;margin:0 0 24px}.layout{display:grid;grid-template-columns:minmax(0,1fr) 285px;gap:25px;align-items:start}.content,.navigation{background:#fff;border:1px solid #dce0e4;border-radius:7px;padding:25px}.navigation{position:sticky;top:20px;padding:22px}.navigation h2{font-size:18px}.qgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:7px}.qnum{position:relative;border:1px solid #8c9eaa;background:white;color:#263b49;border-radius:3px;min-height:38px;padding:8px 0;font-size:15px}.qnum.answered{background:linear-gradient(#fff 48%,#cbd4db 48%)}.qnum.current{outline:3px solid #0f6cbf;outline-offset:1px}.qnum.flagged:after{content:'⚑';position:absolute;right:-4px;top:-8px;color:#9b5100}.qnum.right{background:#d8efdf;border-color:#2c7b42}.qnum.wrong{background:#f8dddd;border-color:#b64141}.question-wrap{display:grid;grid-template-columns:145px minmax(0,1fr);gap:20px}.info{background:#f0f2f3;border:1px solid #d7dcdf;border-radius:4px;padding:15px;font-size:14px;line-height:1.6}.info strong{font-size:18px}.info p{margin:7px 0}.qbody{background:#e7f3f5;border:1px solid #cddfe2;border-radius:4px;padding:25px}.question-text{font-size:18px;line-height:1.6;white-space:pre-wrap;margin:0 0 18px}.hint{font-size:14px;color:#455a64;margin:0 0 12px}fieldset{border:0;margin:0;padding:0;min-width:0}legend{width:100%}.option{display:flex;gap:11px;align-items:flex-start;cursor:pointer;padding:13px 12px;margin:7px 0;border:1px solid transparent;border-radius:4px;line-height:1.55;white-space:pre-wrap}.option:hover{background:#d9eaed}.option:has(input:checked){background:#fff;border-color:#87aebd}.option input{margin-top:5px;flex-shrink:0;accent-color:#0f6cbf}.option.correct{background:#dff0e4;border-color:#4d9860}.option.incorrect{background:#f9e0df;border-color:#bb615c}button{font:inherit;cursor:pointer;line-height:1.4}button:disabled{opacity:.5;cursor:default}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #a15a00;outline-offset:3px}.btn{border:1px solid #0f6cbf;background:#0f6cbf;color:#fff;border-radius:4px;padding:10px 18px}.btn:hover{background:#09599f}.secondary{border-color:#bbc4cb;background:#e9edf0;color:#293740}.secondary:hover{background:#d8e0e6}.link{border:0;background:none;color:#0c5eaa;padding:0;text-decoration:underline;font-size:14px}.flag{display:block;text-align:left;text-decoration:none;margin-top:12px}.actions{display:flex;gap:12px;justify-content:space-between;margin-top:25px;flex-wrap:wrap}.navtext{color:#5c6b75;font-size:13px;line-height:1.5;margin:18px 0}.finish{margin-top:18px;width:100%}.hidden{display:none!important}.summary{width:100%;border-collapse:collapse;margin:22px 0}.summary th,.summary td{border-bottom:1px solid #dce0e4;padding:11px;text-align:left}.summary th{background:#f0f2f4}.status{font-size:14px;color:#50616d}.feedback{background:#fff4cf;border:1px solid #e2ce91;padding:18px;margin-top:18px;line-height:1.6}.feedback small{display:block;margin-top:10px;color:#5d6063}.score{font-size:27px;color:#236636;font-weight:700}.muted{color:#596a77;font-size:14px;line-height:1.6}.alert{padding:15px;border:1px solid #ead19a;background:#fff7df;line-height:1.6;margin:18px 0}dialog{max-width:540px;width:calc(100% - 36px);border:1px solid #bec9d1;border-radius:8px;padding:28px}dialog::backdrop{background:#10233488}dialog p{line-height:1.65}#progress{margin-top:18px;font-size:14px}footer{margin-top:25px;font-size:13px;color:#687784;line-height:1.6}@media(max-width:900px){.layout{grid-template-columns:1fr}.navigation{position:static}.qgrid{grid-template-columns:repeat(10,1fr)}}@media(max-width:600px){main{padding:22px 12px}.content{padding:16px}.question-wrap{grid-template-columns:1fr}.info{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.info p{margin:0}.info .flag{margin:0 0 0 auto}.qbody{padding:17px}.qgrid{grid-template-columns:repeat(5,1fr)}h1{font-size:25px}.tag{display:none}.summary th,.summary td{padding:9px 5px}}
+
+.layout.single{grid-template-columns:minmax(0,1fr)}.layout.single .content{max-width:900px}.course-link{border:0;background:none;color:#354957;padding:0;font-size:16px}.course-link:hover{text-decoration:underline}.intro-text{line-height:1.7;max-width:800px}.start-actions{justify-content:flex-start;margin-bottom:25px}.history-heading{margin-top:35px}.table-scroll{overflow-x:auto}.review-question{border-bottom:1px solid #cdd5da;padding:25px 0}.review-question .question-wrap{margin-bottom:5px}.review-question:first-of-type{padding-top:0}.navigation{max-height:calc(100dvh - 40px);overflow-y:auto;scrollbar-width:thin}.qnum.flagged:after{content:'';width:0;height:0;right:0;top:0;border-top:12px solid #c33232;border-left:12px solid transparent}.qnum.right{background:linear-gradient(#fff 48%,#3f8252 48%)}.qnum.wrong{background:linear-gradient(#fff 48%,#bd4b48 48%)}.qnum.right:before,.qnum.wrong:before{position:absolute;bottom:0;left:0;width:100%;color:#fff;font-size:11px;line-height:13px}.qnum.right:before{content:'✓'}.qnum.wrong:before{content:'×'}.qnum.right,.qnum.wrong{padding-top:2px;padding-bottom:14px}.qnum.current{outline:2px solid #36434d;outline-offset:1px}#save-status{font-size:12px}legend:focus,h2:focus{outline:none}@media(max-width:900px){.navigation{max-height:none;overflow:visible}.layout.single .content{max-width:none}}@media(max-width:600px){.question-text{font-size:17px}.sub{font-size:14px}.review-question .info{display:block}.summary th{width:auto}}
 </style></head><body>
-<header><span class="brand">ОПАМ</span><span>Підготовка до екзамену</span><span class="tag">Тренувальний тест · 50 питань</span></header>
+<header><span class="brand">ОПАМ</span><button class="course-link" id="course-home">Підготовка до екзамену</button><span class="tag">Тренувальний тест · 50 питань</span></header>
 <main><p class="crumb">ОПАМ / Самоперевірка / Тест за лекціями</p><h1>Тест для самоперевірки з ОПАМ</h1><p class="sub">20 легких, 20 середніх і 10 складних питань. Варіанти відповідей перемішуються в кожній новій спробі.</p>
-<div class="layout"><div class="content"><div id="screen"></div></div><aside class="navigation" aria-label="Навігація тесту"><h2>Навігація тесту</h2><div class="qgrid" id="nav"></div><p id="progress" aria-live="polite"></p><p class="navtext">Синя рамка — поточне питання.<br>Сіра позначка — відповідь обрано.<br>⚑ — питання позначено.</p><button class="btn secondary finish" id="finish">Завершити спробу…</button><button class="btn secondary finish hidden" id="new">Почати нову спробу</button></aside></div>
-<footer>Самостійний тренажер у стилі Moodle. Відповіді зберігаються під час переходів між питаннями й перевіряються після завершення спроби. Результати не надсилаються до Moodle. Оновлення сторінки починає нову спробу.</footer></main>
+<div class="layout"><div class="content"><div id="screen"></div></div><aside id="side" class="navigation" aria-label="Навігація тесту"><h2>Навігація тесту</h2><div class="qgrid" id="nav"></div><p id="progress" aria-live="polite"></p><p id="save-status" class="muted" aria-live="polite"></p><p class="navtext" id="legend-text">Синя рамка — поточне питання.<br>Сіра позначка — відповідь обрано.<br>⚑ — питання позначено.</p><button class="btn secondary finish" id="finish">Завершити спробу…</button><button class="btn secondary finish hidden" id="to-results">До результатів</button><button class="btn secondary finish hidden" id="new">Почати нову спробу</button></aside></div>
+<footer>Самостійний тренажер у стилі Moodle. Автозбереження та продовження спроби працюють у цьому браузері. Правильні відповіді й пояснення відкриваються після завершення. Навчальний тест не надсилає результати до Moodle.</footer></main>
 <dialog id="confirm"><h2>Надіслати відповіді та завершити?</h2><p id="confirm-text"></p><p>Після завершення змінити відповіді в цій спробі буде неможливо. Ви побачите результат і пояснення.</p><div class="actions"><button class="btn secondary" id="cancel">Скасувати</button><button class="btn" id="submit">Надіслати та завершити</button></div></dialog>
 <dialog id="restart"><h2>Почати нову спробу?</h2><p>Поточні відповіді та позначки буде очищено, а варіанти відповідей перемішано.</p><div class="actions"><button class="btn secondary" id="restart-cancel">Скасувати</button><button class="btn" id="restart-submit">Почати знову</button></div></dialog>
 <script id="quiz-data" type="application/json">[
@@ -311,7 +313,7 @@
       1
     ],
     "why": "У групі допускається не більше одного вибраного RadioButton; до вибору може не бути жодного.",
-    "page": 1,
+    "page": 2,
     "sourceName": "11 Прапорці Перемикачі Групи Списки.pdf"
   },
   {
@@ -471,7 +473,7 @@
       1,
       2
     ],
-    "why": "Обидва перші способи запобігають повторній обробці одного заголовка в межах одиниці компіляції.",
+    "why": "Конструкція #ifndef / #define / #endif та директива #pragma once запобігають повторній обробці заголовка в межах однієї одиниці компіляції.",
     "page": 5,
     "sourceName": "2 Технологія_обробки_багатофайлова_організація.pdf"
   },
@@ -612,15 +614,14 @@
       "Додати всі RadioButton безпосередньо на одну форму й змінити тільки Text",
       "Розмістити кожен набір у власному GroupBox",
       "Замінити Checked на Font",
-      "Використати окремі контейнерні групи для перемикачів",
+      "Задати різні значення TabIndex для кожного набору перемикачів",
       "Задати всім однаковий Name"
     ],
     "correct": [
-      1,
-      3
+      1
     ],
-    "why": "Взаємовиключення RadioButton визначає їхня група-контейнер; підписи не створюють нових груп.",
-    "page": 1,
+    "why": "Кожний набір RadioButton потрібно помістити в окремий GroupBox. Text, Name і TabIndex не створюють незалежних груп.",
+    "page": 4,
     "sourceName": "11 Прапорці Перемикачі Групи Списки.pdf"
   },
   {
@@ -727,7 +728,7 @@
       1,
       4
     ],
-    "why": "Перші три властивості стосуються вибору файла; номер фільтра задає FilterIndex.",
+    "why": "FileName задає вибраний файл, Filter — типи файлів, InitialDirectory — початковий каталог. Номер активного фільтра задає FilterIndex.",
     "page": 1,
     "sourceName": "13 Компоненти діалогу.pdf"
   },
@@ -822,9 +823,9 @@
     "keyword": "undefined reference",
     "text": "main.cpp бачить прототип double area(double r) у shapes.h. Код компілюється, але при компонуванні виникає unresolved external symbol для area. У shapes.cpp є правильне визначення. Що слід перевірити насамперед?",
     "options": [
-      "Чи дорівнює Text головної форми назві функції",
-      "Чи виконано ShowDialog() перед викликом area",
-      "Чи встановлено Multiline = true",
+      "Повторно оголосити прототип area у main.cpp, не змінюючи склад збірки",
+      "Замінити оголошення double area(double r); на extern double area(double r);, не підключаючи визначення",
+      "Додати #pragma once до shapes.h, щоб воно створило відсутній об’єктний модуль",
       "Чи входить shapes.cpp до поточної збірки та чи підключається відповідний об’єктний модуль"
     ],
     "correct": [
@@ -841,9 +842,9 @@
     "keyword": "extern",
     "text": "У common.h записано int counter = 0; і цей файл підключено в a.cpp та b.cpp. Компонувальник повідомляє про повторне визначення. Яке виправлення правильне?",
     "options": [
-      "Додати #pragma once і вважати проблему між двома .cpp розв’язаною",
-      "Змінити порядок відкриття файлів у Solution Explorer",
-      "Додати ще одне int counter = 0; у main.cpp",
+      "Додати #pragma once до common.h: цього досить для усунення визначення у двох .cpp",
+      "Записати static int counter = 0; у common.h і вважати його однією спільною змінною для обох .cpp",
+      "Записати extern int counter = 0; у common.h і залишити його підключеним до обох .cpp",
       "У common.h залишити extern int counter;, а int counter = 0; визначити в одному .cpp"
     ],
     "correct": [
@@ -861,9 +862,9 @@
     "text": "Користувач ввів \"abc\". Обробник виконує Convert::ToDouble(textBox1->Text). Яка дія найкраще відповідає описаній у лекції обробці такого випадку?",
     "options": [
       "Обробити FormatException і повідомити про неправильний формат введення",
-      "Очікувати, що успішна компіляція перетворить \"abc\" на число",
-      "Перенести виклик у FormClosed, бо там винятки не виникають",
-      "Змінити Visible кнопки, щоб перетворення гарантовано стало успішним"
+      "Перехоплювати лише OverflowException, оскільки будь-який нечисловий рядок означає переповнення",
+      "Задати TextBox.Multiline = false: однорядкове поле автоматично відхиляє всі літери",
+      "Замінити Convert::ToDouble на Convert::ToInt32: для рядка \"abc\" перетворення тоді стане успішним"
     ],
     "correct": [
       0
@@ -880,9 +881,9 @@
     "text": "Є незбережені зміни. Користувач натиснув хрестик і в запиті підтвердження вибрав «Скасувати». Де та як правильно залишити вікно відкритим?",
     "options": [
       "У FormClosed установити e->Cancel = true",
-      "У Paint виконати this->Close()",
+      "У FormClosing ще раз викликати Close() замість скасування події",
       "У FormClosing установити e->Cancel = true",
-      "Змінити Text форми на «Скасовано» без скасування закриття"
+      "Показати MessageBox із кнопкою «Скасувати», але не перевіряти результат і не змінювати e->Cancel"
     ],
     "correct": [
       2
@@ -899,8 +900,8 @@
     "text": "Після SaveFileDialog користувач натиснув «Скасувати». Програма все одно записала дані за попереднім FileName. Яке виправлення усуває причину?",
     "options": [
       "Завжди записувати файл, якщо FileName не порожній",
-      "Змінити Filter на \"Усі файли|*.*\" і завжди записувати",
-      "Замінити SaveFileDialog на ColorDialog",
+      "Виконати запис до виклику ShowDialog(), а результат діалогу перевірити після запису",
+      "Записувати дані, якщо ShowDialog() повернув DialogResult::Cancel",
       "Записувати файл лише якщо ShowDialog() повернув DialogResult::OK"
     ],
     "correct": [
@@ -936,9 +937,9 @@
     "keyword": "SelectedIndex",
     "text": "ComboBox містить три елементи, але жоден не вибрано. Код звертається до Items[SelectedIndex]. Яка перевірка потрібна перед доступом?",
     "options": [
-      "Викликати Clear() і відразу звернутися до того самого індексу",
+      "Перевірити SelectedIndex > 0 і SelectedIndex < Items->Count",
       "Переконатися, що SelectedIndex >= 0 і SelectedIndex < Items->Count",
-      "Перевірити Text головної форми",
+      "Перевірити лише SelectedIndex < Items->Count",
       "Перевірити лише Items->Count > 0"
     ],
     "correct": [
@@ -956,9 +957,9 @@
     "text": "textBox1 містить рядки «Київ» і «Львів». Виконано textBox2->Lines = textBox1->Lines;. Після цього користувач повністю змінив Text у textBox1. Що відбудеться з textBox2 без нового присвоєння чи обробника синхронізації?",
     "options": [
       "textBox2 автоматично показуватиме всі майбутні зміни textBox1",
-      "Присвоєння Lines автоматично збереже обидва поля у файл",
+      "Обидва поля надалі використовуватимуть спільне редаговане сховище тексту через властивість Lines",
       "У textBox2 залишаться передані раніше рядки",
-      "Обидва TextBox видаляться з форми"
+      "textBox2 очиститься, щойно textBox1 згенерує TextChanged, навіть без обробника події"
     ],
     "correct": [
       2
@@ -975,9 +976,9 @@
     "text": "Зображення 800×400 потрібно повністю показати в PictureBox 200×200 без спотворення пропорцій. Який результат дає Zoom?",
     "options": [
       "Зображення приблизно 200×100 із вільним простором у рамці",
-      "Буде показано тільки центральний фрагмент 200×200 без масштабування",
+      "Зображення 400×200, обрізане по горизонталі до меж компонента",
       "Зображення 200×200 зі спотвореними пропорціями",
-      "PictureBox обов’язково збільшиться до 800×400"
+      "Зображення залишиться 800×400; Zoom лише перемістить його в центр"
     ],
     "correct": [
       0
@@ -993,16 +994,16 @@
     "keyword": "обробника",
     "text": "У Tick таймера інтерфейсу Windows Forms виконується тривале обчислення. Чому зменшення Interval не гарантує частих оновлень вікна?",
     "options": [
-      "Stop() автоматично прискорює виконання поточного обчислення",
+      "Кожний Tick запускається в окремому потоці, але всі потоки очікують завершення попереднього",
       "Тривалий обробник займає потік інтерфейсу та затримує обробку наступних повідомлень",
-      "Interval керує виключно кольором таймера",
-      "Кожен Tick автоматично виконується у власному незалежному потоці"
+      "Interval задає тільки паузу до першого Tick, тому не впливає на наступні події",
+      "Зменшення Interval збільшує пріоритет потоку інтерфейсу й тому має завжди усувати затримки"
     ],
     "correct": [
       1
     ],
     "why": "Таймер Windows Forms працює через цикл повідомлень інтерфейсу; обробники мають бути короткими, щоб вікно лишалося чутливим.",
-    "page": 3,
+    "page": 7,
     "sourceName": "14 КомпонентиMaskedTextBox, PictureBox, DateTimePicker, Timer.pdf"
   }
 ]</script>
@@ -1011,20 +1012,32 @@
 const originalQuestions=JSON.parse(document.getElementById('quiz-data').textContent);
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const letter=i=>String.fromCharCode(65+i);
+const letter=i=>String.fromCharCode(97+i);
+const VERSION=3, STORAGE='opam-exam-attempt-v3', HISTORY='opam-exam-history-v3';
+const levelNames={1:'Легкий рівень',2:'Середній рівень',3:'Складний рівень'};
 function shuffledQuestions(items,random=Math.random){return items.map(q=>{const order=q.options.map((_,i)=>i);for(let i=order.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[order[i],order[j]]=[order[j],order[i]];}return {...q,options:order.map(i=>q.options[i]),correct:order.map((old,i)=>q.correct.includes(old)?i:-1).filter(i=>i>=0)};});}
 function assess(items,answers){let total=0,levels={1:0,2:0,3:0};const rows=items.map(q=>{const selected=(answers[q.id]||[]).slice().sort((a,b)=>a-b);const ok=selected.length===q.correct.length&&selected.every((v,i)=>v===q.correct[i]);if(ok){total++;levels[q.level]++;}return {id:q.id,ok,selected};});return {total,levels,rows};}
-let questions=[],answers={},flags=new Set(),current=0,finished=false,mode='question',started=0,ended=0,result=null;
-const levelNames={1:'Легкий рівень',2:'Середній рівень',3:'Складний рівень'};
+function readStore(key,fallback){try{return JSON.parse(localStorage.getItem(key))??fallback;}catch{return fallback;}}
+function writeStore(key,value){try{localStorage.setItem(key,JSON.stringify(value));return true;}catch{return false;}}
+function validSnapshot(s){return !!s&&s.version===VERSION&&Array.isArray(s.questions)&&s.questions.length===50&&s.questions.every((q,i)=>{const o=originalQuestions[i];return q.id===o.id&&q.text===o.text&&Array.isArray(q.options)&&q.options.length===o.options.length&&JSON.stringify([...q.options].sort())===JSON.stringify([...o.options].sort())&&Array.isArray(q.correct)&&JSON.stringify(q.correct.map(j=>q.options[j]).sort())===JSON.stringify(o.correct.map(j=>o.options[j]).sort());})&&s.answers&&Number.isFinite(s.started)&&Number.isInteger(s.current)&&s.current>=0&&s.current<50&&s.questions.every(q=>Array.isArray(s.answers[q.id]||[])&&(s.answers[q.id]||[]).every(i=>Number.isInteger(i)&&i>=0&&i<q.options.length));}
+let questions=[],answers={},flags=new Set(),current=0,finished=false,mode='home',started=0,ended=0,result=null,attemptId='',savedAt=0,storageOK=true;
+function snapshot(){return {version:VERSION,id:attemptId,questions,answers,flags:[...flags],current,finished,mode,started,ended};}
+function saveAttempt(){if(!questions.length||finished)return;savedAt=Date.now();storageOK=writeStore(STORAGE,snapshot());}
+function dateText(t){return new Date(t).toLocaleString('uk-UA',{day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'});}
 function answeredCount(){return questions.filter(q=>(answers[q.id]||[]).length).length;}
-function nav(){const fragment=document.createDocumentFragment();questions.forEach((q,i)=>{const b=document.createElement('button');const answered=(answers[q.id]||[]).length>0;const row=result?.rows[i];b.type='button';b.textContent=q.id;b.className='qnum'+(answered?' answered':'')+(mode==='question'&&i===current?' current':'')+(flags.has(q.id)?' flagged':'')+(finished?(row.ok?' right':' wrong'):'');b.setAttribute('aria-label','Питання '+q.id+(finished?(row.ok?' — правильно':' — неправильно'):answered?' — відповідь обрано':' — без відповіді'));if(mode==='question'&&i===current)b.setAttribute('aria-current','step');b.onclick=()=>showQuestion(i,true);fragment.appendChild(b);});$('nav').replaceChildren(fragment);$('progress').textContent=finished?'Спробу завершено · '+result.total+' / 50':'Відповіли: '+answeredCount()+' / 50';$('finish').classList.toggle('hidden',finished);$('new').classList.toggle('hidden',!finished);}
-function showQuestion(i,focus=false){current=i;mode='question';const q=questions[i],selected=answers[q.id]||[],multiple=q.level===2;const row=finished?result.rows[i]:null;const state=finished?(row.ok?'Правильно':'Неправильно'):(selected.length?'Відповідь збережено':'Відповіді ще немає');
-$('screen').innerHTML=`<div class="question-wrap"><div class="info"><strong>Питання ${q.id}</strong><p id="q-status">${state}</p><p>Балів: ${finished?(row.ok?'1,00':'0,00')+' / ':''}1,00</p><button type="button" id="flag" class="link flag" aria-pressed="${flags.has(q.id)}">${flags.has(q.id)?'⚑ Зняти позначку':'⚐ Позначити питання'}</button></div><div><div class="qbody"><p class="hint">${esc(levelNames[q.level])}</p><fieldset><legend class="question-text" tabindex="-1" id="question-title">${esc(q.text)}</legend><p class="hint">${multiple?'Виберіть одну або кілька відповідей:':'Виберіть одну відповідь:'}</p>${q.options.map((o,j)=>`<label class="option${finished&&q.correct.includes(j)?' correct':''}${finished&&selected.includes(j)&&!q.correct.includes(j)?' incorrect':''}"><input type="${multiple?'checkbox':'radio'}" name="answer" value="${j}" ${selected.includes(j)?'checked':''} ${finished?'disabled':''}><span>${letter(j).toLowerCase()}. ${esc(o)}</span></label>`).join('')}</fieldset>${!finished?'<button id="clear" class="link" type="button">Очистити вибір</button>':''}</div>${finished?`<div class="feedback"><b>Правильна відповідь: ${q.correct.map(j=>letter(j).toLowerCase()).join(', ')}</b><p>${esc(q.why)}</p><small>Джерело: ${esc(q.sourceName)}, с. ${q.page}.</small></div>`:''}</div></div><div class="actions"><button class="btn secondary" id="prev" ${i===0?'disabled':''}>Попередня сторінка</button><button class="btn" id="next">${i<questions.length-1?'Наступна сторінка':finished?'До результатів':'Завершити спробу…'}</button></div>${finished?'<p><button class="link" id="results">Повернутися до результатів</button></p>':''}`;
-$('flag').onclick=()=>{flags.has(q.id)?flags.delete(q.id):flags.add(q.id);$('flag').textContent=flags.has(q.id)?'⚑ Зняти позначку':'⚐ Позначити питання';$('flag').setAttribute('aria-pressed',String(flags.has(q.id)));nav();};
-if(!finished){$('screen').querySelectorAll('input[name="answer"]').forEach(input=>input.onchange=()=>{answers[q.id]=Array.from($('screen').querySelectorAll('input[name="answer"]:checked')).map(x=>Number(x.value)).sort((a,b)=>a-b);$('q-status').textContent=answers[q.id].length?'Відповідь збережено':'Відповіді ще немає';nav();});$('clear').onclick=()=>{answers[q.id]=[];showQuestion(i);};}
-$('prev').onclick=()=>showQuestion(i-1,true);$('next').onclick=()=>i<questions.length-1?showQuestion(i+1,true):finished?showResults():showSummary();if(finished)$('results').onclick=showResults;nav();if(focus)$('question-title').focus();}
-function showSummary(){mode='summary';const missing=50-answeredCount();$('screen').innerHTML=`<h2 tabindex="-1" id="summary-title">Підсумок спроби</h2><p>Відповіді збережено для ${answeredCount()} із 50 питань.</p>${missing?`<div class="alert">Без відповіді: <b>${missing}</b>. Можна повернутися до цих питань перед завершенням.</div>`:''}<table class="summary"><thead><tr><th>Питання</th><th>Статус відповіді</th><th>Позначка</th></tr></thead><tbody>${questions.map((q,i)=>`<tr><td><button class="link summary-question" data-index="${i}">${q.id}</button></td><td>${(answers[q.id]||[]).length?'Відповідь збережено':'Відповіді ще немає'}</td><td>${flags.has(q.id)?'⚑':''}</td></tr>`).join('')}</tbody></table><div class="actions"><button class="btn secondary" id="back">Повернутися до спроби</button><button class="btn" id="send">Надіслати відповіді та завершити</button></div>`;$('screen').querySelectorAll('.summary-question').forEach(b=>b.onclick=()=>showQuestion(Number(b.dataset.index),true));$('back').onclick=()=>showQuestion(current,true);$('send').onclick=()=>{$('confirm-text').textContent=missing?'Без відповіді залишилося '+missing+' із 50 питань. Вони отримають 0 балів.':'Ви відповіли на всі 50 питань.';$('confirm').showModal();};nav();$('summary-title').focus();}
-function showResults(){mode='results';const elapsed=Math.max(1,Math.round((ended-started)/1000));$('screen').innerHTML=`<h2 tabindex="-1" id="results-title">Результати спроби</h2><table class="summary"><tbody><tr><th>Стан</th><td>Завершено</td></tr><tr><th>Витрачено часу</th><td>${Math.floor(elapsed/60)} хв ${elapsed%60} с</td></tr><tr><th>Бали</th><td><span class="score">${result.total} / 50</span></td></tr><tr><th>Результат</th><td>${result.total*2}%</td></tr><tr><th>Легкі питання</th><td>${result.levels[1]} / 20</td></tr><tr><th>Середні питання</th><td>${result.levels[2]} / 20</td></tr><tr><th>Складні питання</th><td>${result.levels[3]} / 10</td></tr></tbody></table><p class="muted">За питання з кількома відповідями нараховується 1 бал лише тоді, коли вибрано всі правильні варіанти без зайвих. Це тренувальний результат, а не офіційна оцінка викладача.</p><div class="actions"><button class="btn" id="review">Переглянути відповіді</button><button class="btn secondary" id="again">Нова спроба</button></div>`;$('review').onclick=()=>showQuestion(0,true);$('again').onclick=()=>$('restart').showModal();nav();$('results-title').focus();}
-function startAttempt(){questions=shuffledQuestions(originalQuestions);answers={};flags=new Set();current=0;finished=false;result=null;started=Date.now();showQuestion(0);}
-$('finish').onclick=showSummary;$('new').onclick=()=>$('restart').showModal();$('cancel').onclick=()=>$('confirm').close();$('submit').onclick=()=>{$('confirm').close();finished=true;ended=Date.now();result=assess(questions,answers);showResults();};$('restart-cancel').onclick=()=>$('restart').close();$('restart-submit').onclick=()=>{$('restart').close();startAttempt();$('question-title').focus();};startAttempt();
+function setLayout(single=false){document.querySelector('.layout').classList.toggle('single',single);$('side').classList.toggle('hidden',single);}
+function resetViewport(){window.scrollTo({top:0,behavior:'instant'});}
+function nav(){if(!questions.length)return;const fragment=document.createDocumentFragment();questions.forEach((q,i)=>{const b=document.createElement('button');const answered=(answers[q.id]||[]).length>0;const row=result?.rows[i];b.type='button';b.textContent=q.id;b.className='qnum'+(answered?' answered':'')+(mode==='question'&&i===current?' current':'')+(flags.has(q.id)?' flagged':'')+(finished?(row.ok?' right':' wrong'):'');b.setAttribute('aria-label','Питання '+q.id+(finished?(row.ok?' — правильно':' — неправильно'):answered?' — відповідь надана':' — без відповіді'));if(mode==='question'&&i===current)b.setAttribute('aria-current','step');b.onclick=()=>showQuestion(i,true);fragment.appendChild(b);});$('nav').replaceChildren(fragment);$('progress').textContent=finished?'Спробу завершено · '+result.total+' / 50':'Відповіли: '+answeredCount()+' / 50';$('save-status').textContent=finished?'Результат збережено в цьому браузері':storageOK?'Останнє збереження: '+new Date(savedAt||Date.now()).toLocaleTimeString('uk-UA'):'Автозбереження недоступне. Залишайте цю вкладку відкритою.';$('finish').classList.toggle('hidden',finished);$('new').classList.toggle('hidden',!finished);$('to-results').classList.toggle('hidden',!finished);$('legend-text').innerHTML=finished?'Зелений із ✓ — правильно.<br>Червоний із × — неправильно.<br>Червоний трикутник — позначене питання.':'Товста рамка — поточне питання.<br>Сіра нижня частина — відповідь надана.<br>Червоний трикутник — позначене питання.';}
+function history(){const list=readStore(HISTORY,[]);return Array.isArray(list)?list.filter(s=>validSnapshot(s)&&s.finished).slice(0,8):[];}
+function showHome(){mode='home';setLayout(true);const pending=readStore(STORAGE,null);const hasPending=validSnapshot(pending)&&!pending.finished;const list=history();$('screen').innerHTML=`<h2 tabindex="-1" id="home-title">ОПАМ: підготовка до екзамену</h2><p class="intro-text">Тренувальний тест за 13 наданими лекціями: Visual Studio, C++/CLI, Windows Forms, багатофайлові проєкти та компоненти інтерфейсу.</p><table class="summary"><tbody><tr><th>Кількість питань</th><td>50</td></tr><tr><th>Легкий рівень</th><td>1–20: одна правильна відповідь</td></tr><tr><th>Середній рівень</th><td>21–40: одна або кілька правильних відповідей</td></tr><tr><th>Складний рівень</th><td>41–50: одна правильна відповідь із чотирьох</td></tr><tr><th>Дозволені спроби</th><td>Необмежено</td></tr><tr><th>Обмеження часу</th><td>Немає — для самостійної підготовки</td></tr><tr><th>Максимум балів</th><td>50,00</td></tr></tbody></table><p class="muted">Варіанти перемішуються в кожній новій спробі. За питання з кількома відповідями: 1 бал лише за всі правильні варіанти без зайвих. Пояснення відкриваються після завершення.</p>${hasPending?`<div class="alert">Є незавершена спроба від ${dateText(pending.started)}. Відповіді та порядок варіантів можна відновити.</div>`:''}<div class="actions start-actions">${hasPending?'<button class="btn" id="continue">Продовжити останню спробу</button><button class="btn secondary" id="start-new">Почати нову спробу</button>':'<button class="btn" id="start-new">Розпочати тестування</button>'}</div>${list.length?`<h2 class="history-heading">Попередні спроби</h2><div class="table-scroll"><table class="summary"><thead><tr><th>Спроба</th><th>Завершено</th><th>Бали</th><th>Результат</th><th>Перегляд</th></tr></thead><tbody>${list.map((s,i)=>{const score=assess(s.questions,s.answers);return `<tr><td>${list.length-i}</td><td>${dateText(s.ended)}</td><td>${score.total} / 50</td><td>${score.total*2}%</td><td><button class="link history-review" data-index="${i}">Переглянути</button></td></tr>`;}).join('')}</tbody></table></div>`:''}<p class="muted">Відповіді та останні 8 результатів зберігаються локально в цьому браузері. Їх не надсилають до Moodle чи GitHub.</p>`;$('start-new').onclick=()=>hasPending?$('restart').showModal():startAttempt();if(hasPending)$('continue').onclick=()=>restore(pending);$('screen').querySelectorAll('.history-review').forEach(b=>b.onclick=()=>restore(list[Number(b.dataset.index)]));resetViewport();}
+function questionMarkup(q,index){const selected=answers[q.id]||[],multiple=q.level===2,row=finished?result.rows[index]:null;const state=finished?(row.ok?'Правильно':'Неправильно'):(selected.length?'Відповідь надана':'Відповіді ще немає');return `<div class="question-wrap"><div class="info"><strong>Питання ${q.id}</strong><p class="q-status">${state}</p><p>${finished?'Балів: '+(row.ok?'1,00':'0,00')+' з 1,00':'Макс. оцінка: 1,00'}</p>${!finished?`<button type="button" id="flag" class="link flag" aria-pressed="${flags.has(q.id)}">${flags.has(q.id)?'⚑ Зняти позначку':'⚐ Позначити питання'}</button>`:flags.has(q.id)?'<p>⚑ Позначено</p>':''}</div><div><div class="qbody"><p class="hint">${esc(levelNames[q.level])}</p><fieldset><legend class="question-text" tabindex="-1" id="question-title-${q.id}">${esc(q.text)}</legend><p class="hint">${multiple?'Виберіть одну або кілька відповідей:':'Виберіть одну відповідь:'}</p>${q.options.map((o,j)=>`<label class="option${finished&&q.correct.includes(j)?' correct':''}${finished&&selected.includes(j)&&!q.correct.includes(j)?' incorrect':''}"><input type="${multiple?'checkbox':'radio'}" name="answer-${q.id}" value="${j}" ${selected.includes(j)?'checked':''} ${finished?'disabled':''}><span>${letter(j)}. ${esc(o)}${finished&&selected.includes(j)?` <b aria-label="${q.correct.includes(j)?'правильно':'неправильно'}">${q.correct.includes(j)?'✓':'×'}</b>`:''}</span></label>`).join('')}</fieldset>${!finished?'<button id="clear" class="link" type="button">Очистити вибір</button>':''}</div>${finished?`<div class="feedback"><b>Правильна відповідь: ${q.correct.map(j=>letter(j)).join(', ')}</b><p>${esc(q.why)}</p><small>Джерело: ${esc(q.sourceName)}, с. ${q.page}.</small></div>`:''}</div></div>`;}
+function showQuestion(i,focus=false){current=i;mode='question';setLayout();const q=questions[i];$('screen').innerHTML=questionMarkup(q,i)+`<div class="actions"><button class="btn secondary" id="prev" ${i===0?'disabled':''}>Попередня сторінка</button><button class="btn" id="next">${i<questions.length-1?'Наступна сторінка':finished?'Завершити перегляд':'Завершити спробу…'}</button></div>${finished?'<div class="actions"><button class="link" id="results">До результатів</button><button class="link" id="show-all">Показати всі питання на одній сторінці</button></div>':''}`;if(!finished){$('flag').onclick=()=>{flags.has(q.id)?flags.delete(q.id):flags.add(q.id);$('flag').textContent=flags.has(q.id)?'⚑ Зняти позначку':'⚐ Позначити питання';$('flag').setAttribute('aria-pressed',String(flags.has(q.id)));saveAttempt();nav();};$('screen').querySelectorAll('input').forEach(input=>input.onchange=()=>{answers[q.id]=Array.from($('screen').querySelectorAll('input:checked')).map(x=>Number(x.value)).sort((a,b)=>a-b);$('screen').querySelector('.q-status').textContent=answers[q.id].length?'Відповідь надана':'Відповіді ще немає';saveAttempt();nav();});$('clear').onclick=()=>{answers[q.id]=[];showQuestion(i);};}else{$('results').onclick=showResults;$('show-all').onclick=showAll;}$('prev').onclick=()=>showQuestion(i-1,true);$('next').onclick=()=>i<49?showQuestion(i+1,true):finished?showHome():showSummary();saveAttempt();nav();resetViewport();if(focus)$('question-title-'+q.id).focus({preventScroll:true});}
+function showSummary(){mode='summary';setLayout();const missing=50-answeredCount();$('screen').innerHTML=`<h2 tabindex="-1" id="summary-title">Підсумок спроби</h2><p>Відповіді надано для ${answeredCount()} із 50 питань.</p>${missing?`<div class="alert">Без відповіді: <b>${missing}</b>. Можна повернутися до цих питань перед завершенням.</div>`:''}<table class="summary"><thead><tr><th>Питання</th><th>Статус відповіді</th><th>Позначка</th></tr></thead><tbody>${questions.map((q,i)=>`<tr><td><button class="link summary-question" data-index="${i}">${q.id}</button></td><td>${(answers[q.id]||[]).length?'Відповідь надана':'Відповіді ще немає'}</td><td>${flags.has(q.id)?'⚑':''}</td></tr>`).join('')}</tbody></table><div class="actions"><button class="btn secondary" id="back">Повернутися до спроби</button><button class="btn" id="send">Надіслати все та завершити</button></div>`;$('screen').querySelectorAll('.summary-question').forEach(b=>b.onclick=()=>showQuestion(Number(b.dataset.index),true));$('back').onclick=()=>showQuestion(current,true);$('send').onclick=()=>{$('confirm-text').textContent=missing?'Без відповіді залишилося '+missing+' із 50 питань. Вони отримають 0 балів.':'Ви відповіли на всі 50 питань.';$('confirm').showModal();};saveAttempt();nav();resetViewport();$('summary-title').focus({preventScroll:true});}
+function showResults(){mode='results';setLayout();const elapsed=Math.max(0,Math.round((ended-started)/1000));$('screen').innerHTML=`<h2 tabindex="-1" id="results-title">Результати спроби</h2><table class="summary"><tbody><tr><th>Розпочато</th><td>${dateText(started)}</td></tr><tr><th>Стан</th><td>Завершено</td></tr><tr><th>Завершено</th><td>${dateText(ended)}</td></tr><tr><th>Витрачено часу</th><td>${Math.floor(elapsed/60)} хв ${elapsed%60} с</td></tr><tr><th>Бали</th><td><span class="score">${result.total},00 / 50,00</span></td></tr><tr><th>Результат</th><td>${result.total*2}%</td></tr><tr><th>Легкі питання</th><td>${result.levels[1]} / 20</td></tr><tr><th>Середні питання</th><td>${result.levels[2]} / 20</td></tr><tr><th>Складні питання</th><td>${result.levels[3]} / 10</td></tr></tbody></table><p class="muted">Це результат тренувального тесту за лекціями. Для підготовки перегляньте пояснення до помилок і повторіть зазначені сторінки.</p><div class="actions"><button class="btn" id="review">Переглянути відповіді</button><button class="btn secondary" id="home">Повернутися до тесту</button></div>`;$('review').onclick=showAll;$('home').onclick=showHome;nav();resetViewport();$('results-title').focus({preventScroll:true});}
+function showAll(){mode='all';setLayout();$('screen').innerHTML='<h2>Перегляд завершеної спроби</h2>'+questions.map((q,i)=>`<article class="review-question" id="review-${q.id}">${questionMarkup(q,i)}</article>`).join('')+'<div class="actions"><button class="btn" id="end-review">Завершити перегляд</button><button class="btn secondary" id="results">До результатів</button></div>';$('end-review').onclick=showHome;$('results').onclick=showResults;nav();resetViewport();}
+function restore(s){questions=s.questions;answers=s.answers;flags=new Set(s.flags||[]);current=s.current;finished=!!s.finished;started=s.started;ended=s.ended||0;attemptId=s.id;result=finished?assess(questions,answers):null;if(finished)showResults();else if(s.mode==='summary')showSummary();else showQuestion(current,true);}
+function startAttempt(){questions=shuffledQuestions(originalQuestions);answers={};flags=new Set();current=0;finished=false;result=null;started=Date.now();ended=0;attemptId=String(started)+'-'+Math.random().toString(36).slice(2);showQuestion(0,true);}
+function finishAttempt(){if(finished)return;$('confirm').close();finished=true;ended=Date.now();result=assess(questions,answers);const s=snapshot();writeStore(STORAGE,s);const list=history().filter(x=>x.id!==attemptId);list.unshift(s);storageOK=writeStore(HISTORY,list.slice(0,8));showResults();}
+$('finish').onclick=showSummary;$('new').onclick=()=>$('restart').showModal();$('to-results').onclick=showResults;$('course-home').onclick=showHome;$('cancel').onclick=()=>$('confirm').close();$('submit').onclick=finishAttempt;$('restart-cancel').onclick=()=>$('restart').close();$('restart-submit').onclick=()=>{$('restart').close();startAttempt();};showHome();
+
 </script></body></html>
