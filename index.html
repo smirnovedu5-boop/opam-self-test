@@ -1,0 +1,1030 @@
+<!doctype html>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ОПАМ — тренувальний тест</title>
+<style>
+:root{font-family:Arial,system-ui,sans-serif;color:#28323b;background:#f4f5f7;font-size:16px}*{box-sizing:border-box}body{margin:0}header{background:#fff;border-bottom:1px solid #dce0e4;padding:18px 5%;display:flex;align-items:center;gap:20px}.brand{font-weight:700;color:#0f6cbf;font-size:22px}.tag{margin-left:auto;color:#637381;font-size:14px}main{max-width:1320px;margin:auto;padding:30px 28px 60px}.crumb{color:#647481;font-size:14px;margin:0 0 20px}h1{font-size:30px;font-weight:600;margin:0 0 10px}h2{font-size:22px;margin-top:0}.sub{color:#566676;line-height:1.6;margin:0 0 24px}.layout{display:grid;grid-template-columns:minmax(0,1fr) 285px;gap:25px;align-items:start}.content,.navigation{background:#fff;border:1px solid #dce0e4;border-radius:7px;padding:25px}.navigation{position:sticky;top:20px;padding:22px}.navigation h2{font-size:18px}.qgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:7px}.qnum{position:relative;border:1px solid #8c9eaa;background:white;color:#263b49;border-radius:3px;min-height:38px;padding:8px 0;font-size:15px}.qnum.answered{background:linear-gradient(#fff 48%,#cbd4db 48%)}.qnum.current{outline:3px solid #0f6cbf;outline-offset:1px}.qnum.flagged:after{content:'⚑';position:absolute;right:-4px;top:-8px;color:#9b5100}.qnum.right{background:#d8efdf;border-color:#2c7b42}.qnum.wrong{background:#f8dddd;border-color:#b64141}.question-wrap{display:grid;grid-template-columns:145px minmax(0,1fr);gap:20px}.info{background:#f0f2f3;border:1px solid #d7dcdf;border-radius:4px;padding:15px;font-size:14px;line-height:1.6}.info strong{font-size:18px}.info p{margin:7px 0}.qbody{background:#e7f3f5;border:1px solid #cddfe2;border-radius:4px;padding:25px}.question-text{font-size:18px;line-height:1.6;white-space:pre-wrap;margin:0 0 18px}.hint{font-size:14px;color:#455a64;margin:0 0 12px}fieldset{border:0;margin:0;padding:0;min-width:0}legend{width:100%}.option{display:flex;gap:11px;align-items:flex-start;cursor:pointer;padding:13px 12px;margin:7px 0;border:1px solid transparent;border-radius:4px;line-height:1.55;white-space:pre-wrap}.option:hover{background:#d9eaed}.option:has(input:checked){background:#fff;border-color:#87aebd}.option input{margin-top:5px;flex-shrink:0;accent-color:#0f6cbf}.option.correct{background:#dff0e4;border-color:#4d9860}.option.incorrect{background:#f9e0df;border-color:#bb615c}button{font:inherit;cursor:pointer;line-height:1.4}button:disabled{opacity:.5;cursor:default}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #a15a00;outline-offset:3px}.btn{border:1px solid #0f6cbf;background:#0f6cbf;color:#fff;border-radius:4px;padding:10px 18px}.btn:hover{background:#09599f}.secondary{border-color:#bbc4cb;background:#e9edf0;color:#293740}.secondary:hover{background:#d8e0e6}.link{border:0;background:none;color:#0c5eaa;padding:0;text-decoration:underline;font-size:14px}.flag{display:block;text-align:left;text-decoration:none;margin-top:12px}.actions{display:flex;gap:12px;justify-content:space-between;margin-top:25px;flex-wrap:wrap}.navtext{color:#5c6b75;font-size:13px;line-height:1.5;margin:18px 0}.finish{margin-top:18px;width:100%}.hidden{display:none!important}.summary{width:100%;border-collapse:collapse;margin:22px 0}.summary th,.summary td{border-bottom:1px solid #dce0e4;padding:11px;text-align:left}.summary th{background:#f0f2f4}.status{font-size:14px;color:#50616d}.feedback{background:#fff4cf;border:1px solid #e2ce91;padding:18px;margin-top:18px;line-height:1.6}.feedback small{display:block;margin-top:10px;color:#5d6063}.score{font-size:27px;color:#236636;font-weight:700}.muted{color:#596a77;font-size:14px;line-height:1.6}.alert{padding:15px;border:1px solid #ead19a;background:#fff7df;line-height:1.6;margin:18px 0}dialog{max-width:540px;width:calc(100% - 36px);border:1px solid #bec9d1;border-radius:8px;padding:28px}dialog::backdrop{background:#10233488}dialog p{line-height:1.65}#progress{margin-top:18px;font-size:14px}footer{margin-top:25px;font-size:13px;color:#687784;line-height:1.6}@media(max-width:900px){.layout{grid-template-columns:1fr}.navigation{position:static}.qgrid{grid-template-columns:repeat(10,1fr)}}@media(max-width:600px){main{padding:22px 12px}.content{padding:16px}.question-wrap{grid-template-columns:1fr}.info{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.info p{margin:0}.info .flag{margin:0 0 0 auto}.qbody{padding:17px}.qgrid{grid-template-columns:repeat(5,1fr)}h1{font-size:25px}.tag{display:none}.summary th,.summary td{padding:9px 5px}}
+</style></head><body>
+<header><span class="brand">ОПАМ</span><span>Підготовка до екзамену</span><span class="tag">Тренувальний тест · 50 питань</span></header>
+<main><p class="crumb">ОПАМ / Самоперевірка / Тест за лекціями</p><h1>Тест для самоперевірки з ОПАМ</h1><p class="sub">20 легких, 20 середніх і 10 складних питань. Варіанти відповідей перемішуються в кожній новій спробі.</p>
+<div class="layout"><div class="content"><div id="screen"></div></div><aside class="navigation" aria-label="Навігація тесту"><h2>Навігація тесту</h2><div class="qgrid" id="nav"></div><p id="progress" aria-live="polite"></p><p class="navtext">Синя рамка — поточне питання.<br>Сіра позначка — відповідь обрано.<br>⚑ — питання позначено.</p><button class="btn secondary finish" id="finish">Завершити спробу…</button><button class="btn secondary finish hidden" id="new">Почати нову спробу</button></aside></div>
+<footer>Самостійний тренажер у стилі Moodle. Відповіді зберігаються під час переходів між питаннями й перевіряються після завершення спроби. Результати не надсилаються до Moodle. Оновлення сторінки починає нову спробу.</footer></main>
+<dialog id="confirm"><h2>Надіслати відповіді та завершити?</h2><p id="confirm-text"></p><p>Після завершення змінити відповіді в цій спробі буде неможливо. Ви побачите результат і пояснення.</p><div class="actions"><button class="btn secondary" id="cancel">Скасувати</button><button class="btn" id="submit">Надіслати та завершити</button></div></dialog>
+<dialog id="restart"><h2>Почати нову спробу?</h2><p>Поточні відповіді та позначки буде очищено, а варіанти відповідей перемішано.</p><div class="actions"><button class="btn secondary" id="restart-cancel">Скасувати</button><button class="btn" id="restart-submit">Почати знову</button></div></dialog>
+<script id="quiz-data" type="application/json">[
+  {
+    "id": 1,
+    "level": 1,
+    "source": 1,
+    "keyword": "Візуальне програмування",
+    "text": "Що найточніше описує візуальне програмування?",
+    "options": [
+      "Автоматичне створення будь-якої програми без участі розробника",
+      "Редагування лише зображень",
+      "Програмування виключно машинними командами",
+      "Створення інтерфейсу графічними компонентами з можливістю доповнення кодом"
+    ],
+    "correct": [
+      3
+    ],
+    "why": "Візуальні засоби дозволяють компонувати інтерфейс, налаштовувати об’єкти й додавати програмну логіку.",
+    "page": 1,
+    "sourceName": "1 Основні поняття візуального програмування. ІС.pdf"
+  },
+  {
+    "id": 2,
+    "level": 1,
+    "source": 1,
+    "keyword": "Властивості",
+    "text": "Що є властивістю компонента?",
+    "options": [
+      "Дія користувача, на яку реагує програма",
+      "Окремий виконуваний файл",
+      "Характеристика, наприклад колір або текст",
+      "Процедура компонування модулів"
+    ],
+    "correct": [
+      2
+    ],
+    "why": "Властивості описують стан і характеристики об’єкта; методи задають дії, а події повідомляють про зміни чи дії користувача.",
+    "page": 2,
+    "sourceName": "1 Основні поняття візуального програмування. ІС.pdf"
+  },
+  {
+    "id": 3,
+    "level": 1,
+    "source": 1,
+    "keyword": "Подієво",
+    "text": "Що визначає перебіг виконання подієво-орієнтованої програми?",
+    "options": [
+      "Лише алфавітний порядок імен файлів",
+      "Події користувача та системи й відповідні обробники",
+      "Лише порядок розташування кнопок",
+      "Тільки час створення форми"
+    ],
+    "correct": [
+      1
+    ],
+    "why": "Обробники виконуються у відповідь на події, наприклад натискання кнопки.",
+    "page": 2,
+    "sourceName": "1 Основні поняття візуального програмування. ІС.pdf"
+  },
+  {
+    "id": 4,
+    "level": 1,
+    "source": 1,
+    "keyword": "IDE",
+    "text": "Що таке IDE?",
+    "options": [
+      "Інтегроване середовище розробки",
+      "Протокол обміну повідомленнями між формами",
+      "Формат графічного файла",
+      "Метод очищення текстового поля"
+    ],
+    "correct": [
+      0
+    ],
+    "why": "IDE поєднує редактор, засоби побудови, налагодження та інші інструменти розробки.",
+    "page": 2,
+    "sourceName": "1 Основні поняття візуального програмування. ІС.pdf"
+  },
+  {
+    "id": 5,
+    "level": 1,
+    "source": 11,
+    "keyword": "Solution Explorer",
+    "text": "Для чого у Visual Studio призначено Solution Explorer?",
+    "options": [
+      "Перегляд і керування структурою рішення, проєктами та файлами",
+      "Введення числової маски",
+      "Встановлення інтервалу таймера",
+      "Вибір кольору тексту користувачем програми"
+    ],
+    "correct": [
+      0
+    ],
+    "why": "Solution Explorer відображає ієрархічну структуру рішення та його складників.",
+    "page": 1,
+    "sourceName": "5 Засоби VS.pdf"
+  },
+  {
+    "id": 6,
+    "level": 1,
+    "source": 9,
+    "keyword": "Панель елементів",
+    "text": "Яке вікно містить елементи керування для додавання на форму?",
+    "options": [
+      "Error List",
+      "Output",
+      "Call Stack",
+      "Toolbox"
+    ],
+    "correct": [
+      3
+    ],
+    "why": "Toolbox містить доступні компоненти; їх можна перетягувати на форму.",
+    "page": 1,
+    "sourceName": "Клас Form_vs2017.pdf"
+  },
+  {
+    "id": 7,
+    "level": 1,
+    "source": 9,
+    "keyword": "Properties",
+    "text": "Де зручно змінити Text і BackColor вибраного елемента на етапі проєктування?",
+    "options": [
+      "У вікні Call Stack",
+      "У налаштуваннях компонувальника",
+      "У вікні Properties",
+      "У списку точок зупинки"
+    ],
+    "correct": [
+      2
+    ],
+    "why": "Вікно Properties показує властивості поточного вибраного об’єкта.",
+    "page": 1,
+    "sourceName": "Клас Form_vs2017.pdf"
+  },
+  {
+    "id": 8,
+    "level": 1,
+    "source": 12,
+    "keyword": "компонов",
+    "text": "Який інструмент об’єднує об’єктні модулі й потрібні бібліотеки у програму?",
+    "options": [
+      "Редактор піктограм",
+      "Конструктор форм",
+      "Лексичний аналізатор",
+      "Компонувальник"
+    ],
+    "correct": [
+      3
+    ],
+    "why": "Компонувальник пов’язує скомпільовані модулі та розв’язує посилання між ними.",
+    "page": 1,
+    "sourceName": "2 Технологія_обробки_багатофайлова_організація.pdf"
+  },
+  {
+    "id": 9,
+    "level": 1,
+    "source": 13,
+    "keyword": "інтерпретація",
+    "text": "Який опис відповідає інтерпретації у викладі лекції?",
+    "options": [
+      "Лише створення піктограми програми",
+      "Зміна розміру форми без виконання коду",
+      "Послідовний розбір і виконання команд під час роботи програми",
+      "Виключно об’єднання готових об’єктних файлів"
+    ],
+    "correct": [
+      2
+    ],
+    "why": "Лекція протиставляє пооператорне виконання інтерпретатором попередній компіляції вихідного тексту.",
+    "page": 6,
+    "sourceName": "2 Мови програмування і технології.pdf"
+  },
+  {
+    "id": 10,
+    "level": 1,
+    "source": 12,
+    "keyword": "Заголовний",
+    "text": "Що зазвичай розміщують у заголовному файлі .h багатофайлового C++-проєкту?",
+    "options": [
+      "Лише особисті налаштування користувача IDE",
+      "Тільки готовий машинний код",
+      "Тільки журнал помилок виконання",
+      "Оголошення функцій і типів, що утворюють інтерфейс модуля"
+    ],
+    "correct": [
+      3
+    ],
+    "why": "Заголовний файл надає оголошення для інших одиниць компіляції, а реалізації зазвичай розміщують у .cpp.",
+    "page": 6,
+    "sourceName": "2 Технологія_обробки_багатофайлова_організація.pdf"
+  },
+  {
+    "id": 11,
+    "level": 1,
+    "source": 8,
+    "keyword": "Click",
+    "text": "Яку подію зазвичай обробляють для виконання дії після натискання Button?",
+    "options": [
+      "Paint",
+      "Click",
+      "FormClosed",
+      "Resize"
+    ],
+    "correct": [
+      1
+    ],
+    "why": "Подія Click використовується як реакція на активацію кнопки.",
+    "page": 5,
+    "sourceName": "8 Компоненти інтерфейсу Button Panel Label.pdf"
+  },
+  {
+    "id": 12,
+    "level": 1,
+    "source": 8,
+    "keyword": "Label",
+    "text": "Який компонент призначений насамперед для показу текстового напису?",
+    "options": [
+      "Timer",
+      "OpenFileDialog",
+      "TextBox",
+      "Label"
+    ],
+    "correct": [
+      3
+    ],
+    "why": "Label виводить напис; TextBox дає користувачу поле для введення й редагування тексту.",
+    "page": 1,
+    "sourceName": "8 Компоненти інтерфейсу Button Panel Label.pdf"
+  },
+  {
+    "id": 13,
+    "level": 1,
+    "source": 7,
+    "keyword": "Multiline",
+    "text": "Яка властивість TextBox вмикає багаторядковий режим?",
+    "options": [
+      "FileName",
+      "Multiline",
+      "ImageList",
+      "FilterIndex"
+    ],
+    "correct": [
+      1
+    ],
+    "why": "Multiline = true дозволяє працювати з кількома рядками тексту.",
+    "page": 3,
+    "sourceName": "Компоненти для роботи з текстом.pdf"
+  },
+  {
+    "id": 14,
+    "level": 1,
+    "source": 7,
+    "keyword": "ReadOnly",
+    "text": "Що означає TextBox.ReadOnly = true?",
+    "options": [
+      "Користувач не може редагувати текст у полі",
+      "Поле обов’язково зникає",
+      "Текст автоматично зберігається у файл",
+      "У полі дозволено тільки цифри"
+    ],
+    "correct": [
+      0
+    ],
+    "why": "ReadOnly забороняє користувацьке редагування, але не означає приховування чи збереження.",
+    "page": 4,
+    "sourceName": "Компоненти для роботи з текстом.pdf"
+  },
+  {
+    "id": 15,
+    "level": 1,
+    "source": 4,
+    "keyword": "CheckBox",
+    "text": "Що доцільно використати для незалежного вибору кількох опцій?",
+    "options": [
+      "Один Timer",
+      "Один Label",
+      "Кілька RadioButton в одній групі",
+      "Кілька CheckBox"
+    ],
+    "correct": [
+      3
+    ],
+    "why": "Прапорці CheckBox незалежні; перемикачі RadioButton в одній групі призначені для взаємовиключного вибору.",
+    "page": 1,
+    "sourceName": "11 Прапорці Перемикачі Групи Списки.pdf"
+  },
+  {
+    "id": 16,
+    "level": 1,
+    "source": 4,
+    "keyword": "RadioButton",
+    "text": "Скільки RadioButton у межах однієї групи може бути вибрано одночасно?",
+    "options": [
+      "Обов’язково два",
+      "Не більше одного",
+      "Рівно стільки, скільки вкладок у формі",
+      "Завжди всі"
+    ],
+    "correct": [
+      1
+    ],
+    "why": "У групі допускається не більше одного вибраного RadioButton; до вибору може не бути жодного.",
+    "page": 1,
+    "sourceName": "11 Прапорці Перемикачі Групи Списки.pdf"
+  },
+  {
+    "id": 17,
+    "level": 1,
+    "source": 2,
+    "keyword": "TabPages",
+    "text": "Яка властивість TabControl містить колекцію сторінок?",
+    "options": [
+      "Text",
+      "TabPages",
+      "SelectedIndex",
+      "ImageIndex"
+    ],
+    "correct": [
+      1
+    ],
+    "why": "TabPages — колекція об’єктів TabPage; SelectedIndex задає індекс активної сторінки.",
+    "page": 1,
+    "sourceName": "12  Компонента TabControl.pdf"
+  },
+  {
+    "id": 18,
+    "level": 1,
+    "source": 3,
+    "keyword": "MenuStrip",
+    "text": "Який компонент використовують для головного меню Windows Forms?",
+    "options": [
+      "PictureBox",
+      "ContextMenuStrip",
+      "FontDialog",
+      "MenuStrip"
+    ],
+    "correct": [
+      3
+    ],
+    "why": "MenuStrip призначений для головного меню, а ContextMenuStrip — для контекстного.",
+    "page": 1,
+    "sourceName": "10  Команди для створення меню та панелі додатку.docx.pdf"
+  },
+  {
+    "id": 19,
+    "level": 1,
+    "source": 6,
+    "keyword": "OpenFileDialog",
+    "text": "Для чого використовується OpenFileDialog?",
+    "options": [
+      "Для періодичного запуску події Tick",
+      "Для вибору файла у стандартному діалоговому вікні",
+      "Для створення вкладок",
+      "Для автоматичного читання і показу будь-якого файла без коду"
+    ],
+    "correct": [
+      1
+    ],
+    "why": "Діалог обирає файл; програміст окремо реалізує читання даних і реакцію на вибір.",
+    "page": 1,
+    "sourceName": "13 Компоненти діалогу.pdf"
+  },
+  {
+    "id": 20,
+    "level": 1,
+    "source": 5,
+    "keyword": "Tick",
+    "text": "Яка подія Windows Forms Timer використовується для періодичних дій?",
+    "options": [
+      "Tick",
+      "TextChanged",
+      "FormClosing",
+      "SelectedIndexChanged"
+    ],
+    "correct": [
+      0
+    ],
+    "why": "Через задані інтервали Timer генерує Tick, якщо він увімкнений і потік інтерфейсу може обробляти повідомлення.",
+    "page": 7,
+    "sourceName": "14 КомпонентиMaskedTextBox, PictureBox, DateTimePicker, Timer.pdf"
+  },
+  {
+    "id": 21,
+    "level": 2,
+    "source": 1,
+    "keyword": "Відлагоджувач",
+    "text": "Які засоби допомагають досліджувати стан програми під час налагодження?",
+    "options": [
+      "Call Stack",
+      "FilterIndex",
+      "Точки зупинки",
+      "Mask",
+      "Watch"
+    ],
+    "correct": [
+      0,
+      2,
+      4
+    ],
+    "why": "Точки зупинки, спостереження за змінними та стек викликів — інструменти налагоджувача.",
+    "page": 3,
+    "sourceName": "1 Основні поняття візуального програмування. ІС.pdf"
+  },
+  {
+    "id": 22,
+    "level": 2,
+    "source": 11,
+    "keyword": "Output",
+    "text": "Де згідно з лекцією можна переглянути повідомлення про хід побудови Visual Studio та її результат?",
+    "options": [
+      "Output",
+      "Toolbox",
+      "Поле Mask",
+      "Редактор TabPages",
+      "Палітра ColorDialog"
+    ],
+    "correct": [
+      0
+    ],
+    "why": "Вікно Output показує журнал побудови, зокрема повідомлення про успіх або помилки.",
+    "page": 1,
+    "sourceName": "5 Засоби VS.pdf"
+  },
+  {
+    "id": 23,
+    "level": 2,
+    "source": 12,
+    "keyword": "#include",
+    "text": "Які твердження про .h, .cpp і #include правильні?",
+    "options": [
+      "Заголовний файл може надавати спільні оголошення кільком .cpp",
+      "Файл .cpp зазвичай містить реалізації функцій",
+      "#include підставляє вміст указаного файла під час препроцесування",
+      "Оголошення функції замінює потребу в її визначенні, якщо функцію викликають",
+      "Компонувальник малює кнопки форми"
+    ],
+    "correct": [
+      0,
+      1,
+      2
+    ],
+    "why": "Заголовки надають інтерфейс, .cpp — реалізацію; викликаній звичайній функції потрібне відповідне визначення.",
+    "page": 1,
+    "sourceName": "2 Технологія_обробки_багатофайлова_організація.pdf"
+  },
+  {
+    "id": 24,
+    "level": 2,
+    "source": 12,
+    "keyword": "#pragma once",
+    "text": "Які засоби захищають заголовний файл від повторного включення в одну одиницю компіляції?",
+    "options": [
+      "Зміна назви функції main",
+      "Конструкція #ifndef / #define / #endif",
+      "#pragma once",
+      "extern перед кожним include",
+      "Заміна .h на .exe"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "why": "Обидва перші способи запобігають повторній обробці одного заголовка в межах одиниці компіляції.",
+    "page": 5,
+    "sourceName": "2 Технологія_обробки_багатофайлова_організація.pdf"
+  },
+  {
+    "id": 25,
+    "level": 2,
+    "source": 10,
+    "keyword": "Release",
+    "text": "Які твердження про збирання та поширення CLR-застосунку відповідають лекції?",
+    "options": [
+      "Release використовують для підготовки збірки для користувача",
+      "Після зміни конфігурації слід побудувати потрібну збірку",
+      "Сам факт Build succeeded доводить правильність усіх обчислень",
+      "Release автоматично видаляє всі логічні помилки",
+      "На цільовому комп’ютері може бути потрібна відповідна версія .NET Framework"
+    ],
+    "correct": [
+      0,
+      1,
+      4
+    ],
+    "why": "Успішне збирання не гарантує логічної правильності; Release і необхідні залежності перевіряють окремо.",
+    "page": 8,
+    "sourceName": "6 Компіляція  компан.pdf"
+  },
+  {
+    "id": 26,
+    "level": 2,
+    "source": 9,
+    "keyword": "ShowDialog",
+    "text": "Які твердження про додаткові форми правильні?",
+    "options": [
+      "ShowDialog() показує форму модально",
+      "Show() показує форму немодально",
+      "Кожна додана форма автоматично стає головною",
+      "Для керованого екземпляра C++/CLI використовують gcnew",
+      "Один лише #include створює екземпляр форми"
+    ],
+    "correct": [
+      0,
+      1,
+      3
+    ],
+    "why": "Підключення оголошення класу не створює об’єкт; головну форму визначає запуск застосунку.",
+    "page": 6,
+    "sourceName": "Клас Form_vs2017.pdf"
+  },
+  {
+    "id": 27,
+    "level": 2,
+    "source": 9,
+    "keyword": "FormClosing",
+    "text": "У якій події можна скасувати закриття форми через e->Cancel = true?",
+    "options": [
+      "FormClosed",
+      "Click будь-якого Label",
+      "FormClosing",
+      "Tick будь-якого Timer",
+      "Paint"
+    ],
+    "correct": [
+      2
+    ],
+    "why": "FormClosing виникає до закриття й дає змогу його скасувати; FormClosed — після закриття.",
+    "page": 8,
+    "sourceName": "Клас Form_vs2017.pdf"
+  },
+  {
+    "id": 28,
+    "level": 2,
+    "source": 8,
+    "keyword": "Visible",
+    "text": "Потрібно тимчасово сховати панель разом з її елементами. Які дії підходять?",
+    "options": [
+      "panel1->Text = L\"Приховано\";",
+      "panel1->BackColor = Color::Red;",
+      "panel1->Show();",
+      "panel1->Visible = false;",
+      "panel1->Hide();"
+    ],
+    "correct": [
+      3,
+      4
+    ],
+    "why": "Visible = false і Hide() приховують панель; колір та Text не керують її видимістю.",
+    "page": 5,
+    "sourceName": "8 Компоненти інтерфейсу Button Panel Label.pdf"
+  },
+  {
+    "id": 29,
+    "level": 2,
+    "source": 7,
+    "keyword": "AppendText",
+    "text": "Які відповідності методів TextBox правильні?",
+    "options": [
+      "Paste — зберегти текст у файл",
+      "Focus — створити новий TextBox",
+      "AppendText — додати текст до наявного",
+      "Copy — скопіювати виділений текст у буфер обміну",
+      "Clear — очистити текст"
+    ],
+    "correct": [
+      2,
+      3,
+      4
+    ],
+    "why": "Paste вставляє дані з буфера, а Focus передає фокус уже наявному елементу.",
+    "page": 5,
+    "sourceName": "Компоненти для роботи з текстом.pdf"
+  },
+  {
+    "id": 30,
+    "level": 2,
+    "source": 7,
+    "keyword": "PasswordChar",
+    "text": "Яке налаштування описано в лекції для прихованого введення пароля в однорядковому TextBox?",
+    "options": [
+      "PasswordChar = '*' та Multiline = false",
+      "ReadOnly = true та Visible = false",
+      "TabPages->Clear()",
+      "Filter = \"Пароль|*.pwd\"",
+      "Interval = 1000"
+    ],
+    "correct": [
+      0
+    ],
+    "why": "PasswordChar маскує показ введених символів; це не шифрування й не запис пароля у файл.",
+    "page": 4,
+    "sourceName": "Компоненти для роботи з текстом.pdf"
+  },
+  {
+    "id": 31,
+    "level": 2,
+    "source": 4,
+    "keyword": "GroupBox",
+    "text": "Як зробити дві незалежні групи RadioButton, щоб у кожній обирався свій варіант?",
+    "options": [
+      "Додати всі RadioButton безпосередньо на одну форму й змінити тільки Text",
+      "Розмістити кожен набір у власному GroupBox",
+      "Замінити Checked на Font",
+      "Використати окремі контейнерні групи для перемикачів",
+      "Задати всім однаковий Name"
+    ],
+    "correct": [
+      1,
+      3
+    ],
+    "why": "Взаємовиключення RadioButton визначає їхня група-контейнер; підписи не створюють нових груп.",
+    "page": 1,
+    "sourceName": "11 Прапорці Перемикачі Групи Списки.pdf"
+  },
+  {
+    "id": 32,
+    "level": 2,
+    "source": 4,
+    "keyword": "Items.Count",
+    "text": "Які твердження про ComboBox правильні?",
+    "options": [
+      "SelectedIndex = -1 означає відсутність вибору",
+      "Sorted керує кольором фону",
+      "Items.Count дорівнює індексу останнього елемента для непорожнього списку",
+      "Items містить елементи списку",
+      "Items.Count повертає кількість елементів"
+    ],
+    "correct": [
+      0,
+      3,
+      4
+    ],
+    "why": "Індексація починається з нуля: останній індекс на одиницю менший від кількості; Sorted стосується сортування.",
+    "page": 5,
+    "sourceName": "11 Прапорці Перемикачі Групи Списки.pdf"
+  },
+  {
+    "id": 33,
+    "level": 2,
+    "source": 4,
+    "keyword": "DropDownStyle",
+    "text": "Який режим ComboBox обирають, якщо користувач має тільки вибирати зі списку, без довільного введення?",
+    "options": [
+      "CenterImage",
+      "Multiline",
+      "DropDown",
+      "DropDownList",
+      "CheckOnClick"
+    ],
+    "correct": [
+      3
+    ],
+    "why": "DropDownList обмежує вибір наявними елементами; DropDown має редаговане поле.",
+    "page": 4,
+    "sourceName": "11 Прапорці Перемикачі Групи Списки.pdf"
+  },
+  {
+    "id": 34,
+    "level": 2,
+    "source": 2,
+    "keyword": "SelectedIndex",
+    "text": "Які твердження про TabControl і TabPage правильні?",
+    "options": [
+      "TabPages — це текст заголовка форми",
+      "Text об’єкта TabPage задає заголовок сторінки",
+      "SelectedIndex = 1 активує другу сторінку за наявності щонайменше двох",
+      "SelectedTab містить об’єкт активної сторінки",
+      "Нумерація SelectedIndex починається з одиниці"
+    ],
+    "correct": [
+      1,
+      2,
+      3
+    ],
+    "why": "TabControl керує колекцією сторінок; індекси починаються з нуля, а TabPage має власний заголовок Text.",
+    "page": 2,
+    "sourceName": "12  Компонента TabControl.pdf"
+  },
+  {
+    "id": 35,
+    "level": 2,
+    "source": 3,
+    "keyword": "ContextMenuStrip",
+    "text": "Які відповідності компонентів і властивостей правильні?",
+    "options": [
+      "ShortcutKeys — колір фону меню",
+      "MenuStrip — головне меню",
+      "ContextMenuStrip — контекстне меню",
+      "MainMenuStrip — інтервал оновлення форми",
+      "ToolStrip — панель інструментів"
+    ],
+    "correct": [
+      1,
+      2,
+      4
+    ],
+    "why": "ShortcutKeys задає клавіатурне скорочення, MainMenuStrip пов’язує форму з її головним меню.",
+    "page": 6,
+    "sourceName": "10  Команди для створення меню та панелі додатку.docx.pdf"
+  },
+  {
+    "id": 36,
+    "level": 2,
+    "source": 6,
+    "keyword": "Filter",
+    "text": "Які властивості OpenFileDialog відповідають указаним призначенням?",
+    "options": [
+      "FileName — ім’я або шлях вибраного файла",
+      "Filter — добір типів файлів у діалозі",
+      "Interval — номер поточного фільтра",
+      "Font — вміст відкритого файла",
+      "InitialDirectory — початковий каталог"
+    ],
+    "correct": [
+      0,
+      1,
+      4
+    ],
+    "why": "Перші три властивості стосуються вибору файла; номер фільтра задає FilterIndex.",
+    "page": 1,
+    "sourceName": "13 Компоненти діалогу.pdf"
+  },
+  {
+    "id": 37,
+    "level": 2,
+    "source": 6,
+    "keyword": "ColorDialog",
+    "text": "Який компонент призначений для вибору кольору?",
+    "options": [
+      "ColorDialog",
+      "SaveFileDialog",
+      "PrintDialog",
+      "TabControl",
+      "FontDialog"
+    ],
+    "correct": [
+      0
+    ],
+    "why": "ColorDialog повертає обраний колір; FontDialog — параметри шрифту.",
+    "page": 1,
+    "sourceName": "13 Компоненти діалогу.pdf"
+  },
+  {
+    "id": 38,
+    "level": 2,
+    "source": 5,
+    "keyword": "Маска",
+    "text": "Які твердження про MaskedTextBox правильні?",
+    "options": [
+      "Компонент придатний для форматованого введення телефону",
+      "Маска автоматично записує дані до бази",
+      "Маска може обмежувати допустимі символи за позиціями",
+      "Mask задає шаблон введення",
+      "Маска сама реалізує весь бізнес-контроль даних, наприклад унікальність номера"
+    ],
+    "correct": [
+      0,
+      2,
+      3
+    ],
+    "why": "MaskedTextBox контролює формат введення, а додаткові змістові перевірки та збереження реалізуються окремо.",
+    "page": 1,
+    "sourceName": "14 КомпонентиMaskedTextBox, PictureBox, DateTimePicker, Timer.pdf"
+  },
+  {
+    "id": 39,
+    "level": 2,
+    "source": 5,
+    "keyword": "Zoom",
+    "text": "Який режим PictureBox підганяє зображення до доступної області зі збереженням пропорцій?",
+    "options": [
+      "StretchImage",
+      "CenterImage",
+      "Zoom",
+      "Normal",
+      "AutoSize"
+    ],
+    "correct": [
+      2
+    ],
+    "why": "Zoom масштабує пропорційно; StretchImage може спотворити пропорції, CenterImage не масштабує, AutoSize змінює розмір компонента.",
+    "page": 5,
+    "sourceName": "14 КомпонентиMaskedTextBox, PictureBox, DateTimePicker, Timer.pdf"
+  },
+  {
+    "id": 40,
+    "level": 2,
+    "source": 5,
+    "keyword": "MaxDate",
+    "text": "Які твердження про DateTimePicker і Timer правильні?",
+    "options": [
+      "Timer.Stop() закриває весь застосунок",
+      "MinDate і MaxDate обмежують вибір дат",
+      "ShowUpDown = true приховує DateTimePicker",
+      "Timer.Start() запускає таймер",
+      "DateTimePicker.Value містить вибрану дату й час"
+    ],
+    "correct": [
+      1,
+      3,
+      4
+    ],
+    "why": "Stop() зупиняє таймер; ShowUpDown перемикає спосіб вибору значення на стрілки збільшення та зменшення.",
+    "page": 6,
+    "sourceName": "14 КомпонентиMaskedTextBox, PictureBox, DateTimePicker, Timer.pdf"
+  },
+  {
+    "id": 41,
+    "level": 3,
+    "source": 12,
+    "keyword": "undefined reference",
+    "text": "main.cpp бачить прототип double area(double r) у shapes.h. Код компілюється, але при компонуванні виникає unresolved external symbol для area. У shapes.cpp є правильне визначення. Що слід перевірити насамперед?",
+    "options": [
+      "Чи дорівнює Text головної форми назві функції",
+      "Чи виконано ShowDialog() перед викликом area",
+      "Чи встановлено Multiline = true",
+      "Чи входить shapes.cpp до поточної збірки та чи підключається відповідний об’єктний модуль"
+    ],
+    "correct": [
+      3
+    ],
+    "why": "Оголошення дозволяє скомпілювати виклик, але компонувальнику потрібне визначення з включеного до збірки модуля.",
+    "page": 12,
+    "sourceName": "2 Технологія_обробки_багатофайлова_організація.pdf"
+  },
+  {
+    "id": 42,
+    "level": 3,
+    "source": 12,
+    "keyword": "extern",
+    "text": "У common.h записано int counter = 0; і цей файл підключено в a.cpp та b.cpp. Компонувальник повідомляє про повторне визначення. Яке виправлення правильне?",
+    "options": [
+      "Додати #pragma once і вважати проблему між двома .cpp розв’язаною",
+      "Змінити порядок відкриття файлів у Solution Explorer",
+      "Додати ще одне int counter = 0; у main.cpp",
+      "У common.h залишити extern int counter;, а int counter = 0; визначити в одному .cpp"
+    ],
+    "correct": [
+      3
+    ],
+    "why": "Include guard діє в межах однієї одиниці компіляції. Для спільної звичайної глобальної змінної потрібне оголошення extern і одне визначення.",
+    "page": 7,
+    "sourceName": "2 Технологія_обробки_багатофайлова_організація.pdf"
+  },
+  {
+    "id": 43,
+    "level": 3,
+    "source": 10,
+    "keyword": "FormatException",
+    "text": "Користувач ввів \"abc\". Обробник виконує Convert::ToDouble(textBox1->Text). Яка дія найкраще відповідає описаній у лекції обробці такого випадку?",
+    "options": [
+      "Обробити FormatException і повідомити про неправильний формат введення",
+      "Очікувати, що успішна компіляція перетворить \"abc\" на число",
+      "Перенести виклик у FormClosed, бо там винятки не виникають",
+      "Змінити Visible кнопки, щоб перетворення гарантовано стало успішним"
+    ],
+    "correct": [
+      0
+    ],
+    "why": "Непридатний до числового перетворення рядок спричиняє помилку формату під час виконання; її можна обробити через try/catch.",
+    "page": 6,
+    "sourceName": "6 Компіляція  компан.pdf"
+  },
+  {
+    "id": 44,
+    "level": 3,
+    "source": 9,
+    "keyword": "FormClosing",
+    "text": "Є незбережені зміни. Користувач натиснув хрестик і в запиті підтвердження вибрав «Скасувати». Де та як правильно залишити вікно відкритим?",
+    "options": [
+      "У FormClosed установити e->Cancel = true",
+      "У Paint виконати this->Close()",
+      "У FormClosing установити e->Cancel = true",
+      "Змінити Text форми на «Скасовано» без скасування закриття"
+    ],
+    "correct": [
+      2
+    ],
+    "why": "Рішення про скасування приймають до фактичного закриття — у FormClosing.",
+    "page": 8,
+    "sourceName": "Клас Form_vs2017.pdf"
+  },
+  {
+    "id": 45,
+    "level": 3,
+    "source": 6,
+    "keyword": "DialogResult",
+    "text": "Після SaveFileDialog користувач натиснув «Скасувати». Програма все одно записала дані за попереднім FileName. Яке виправлення усуває причину?",
+    "options": [
+      "Завжди записувати файл, якщо FileName не порожній",
+      "Змінити Filter на \"Усі файли|*.*\" і завжди записувати",
+      "Замінити SaveFileDialog на ColorDialog",
+      "Записувати файл лише якщо ShowDialog() повернув DialogResult::OK"
+    ],
+    "correct": [
+      3
+    ],
+    "why": "Попереднє FileName може зберігатися; саме результат діалогу підтверджує згоду на поточне збереження.",
+    "page": 3,
+    "sourceName": "13 Компоненти діалогу.pdf"
+  },
+  {
+    "id": 46,
+    "level": 3,
+    "source": 2,
+    "keyword": "RemoveAt",
+    "text": "TabControl має сторінки A, B, C саме в такому порядку. Виконано TabPages->RemoveAt(0), потім SelectedIndex = 1. Яка сторінка стане активною?",
+    "options": [
+      "Жодна, тому що індекс 1 завжди недопустимий",
+      "A",
+      "C",
+      "B"
+    ],
+    "correct": [
+      2
+    ],
+    "why": "Після вилучення A лишаються B з індексом 0 і C з індексом 1.",
+    "page": 5,
+    "sourceName": "12  Компонента TabControl.pdf"
+  },
+  {
+    "id": 47,
+    "level": 3,
+    "source": 4,
+    "keyword": "SelectedIndex",
+    "text": "ComboBox містить три елементи, але жоден не вибрано. Код звертається до Items[SelectedIndex]. Яка перевірка потрібна перед доступом?",
+    "options": [
+      "Викликати Clear() і відразу звернутися до того самого індексу",
+      "Переконатися, що SelectedIndex >= 0 і SelectedIndex < Items->Count",
+      "Перевірити Text головної форми",
+      "Перевірити лише Items->Count > 0"
+    ],
+    "correct": [
+      1
+    ],
+    "why": "Непорожній список не гарантує вибору: SelectedIndex може дорівнювати -1.",
+    "page": 5,
+    "sourceName": "11 Прапорці Перемикачі Групи Списки.pdf"
+  },
+  {
+    "id": 48,
+    "level": 3,
+    "source": 7,
+    "keyword": "Lines",
+    "text": "textBox1 містить рядки «Київ» і «Львів». Виконано textBox2->Lines = textBox1->Lines;. Після цього користувач повністю змінив Text у textBox1. Що відбудеться з textBox2 без нового присвоєння чи обробника синхронізації?",
+    "options": [
+      "textBox2 автоматично показуватиме всі майбутні зміни textBox1",
+      "Присвоєння Lines автоматично збереже обидва поля у файл",
+      "У textBox2 залишаться передані раніше рядки",
+      "Обидва TextBox видаляться з форми"
+    ],
+    "correct": [
+      2
+    ],
+    "why": "Разове передавання Lines не створює постійного зв’язування даних чи обробника TextChanged.",
+    "page": 2,
+    "sourceName": "Компоненти для роботи з текстом.pdf"
+  },
+  {
+    "id": 49,
+    "level": 3,
+    "source": 5,
+    "keyword": "Zoom",
+    "text": "Зображення 800×400 потрібно повністю показати в PictureBox 200×200 без спотворення пропорцій. Який результат дає Zoom?",
+    "options": [
+      "Зображення приблизно 200×100 із вільним простором у рамці",
+      "Буде показано тільки центральний фрагмент 200×200 без масштабування",
+      "Зображення 200×200 зі спотвореними пропорціями",
+      "PictureBox обов’язково збільшиться до 800×400"
+    ],
+    "correct": [
+      0
+    ],
+    "why": "Пропорція 2:1 зберігається: за ширини 200 висота становить 100.",
+    "page": 5,
+    "sourceName": "14 КомпонентиMaskedTextBox, PictureBox, DateTimePicker, Timer.pdf"
+  },
+  {
+    "id": 50,
+    "level": 3,
+    "source": 5,
+    "keyword": "обробника",
+    "text": "У Tick таймера інтерфейсу Windows Forms виконується тривале обчислення. Чому зменшення Interval не гарантує частих оновлень вікна?",
+    "options": [
+      "Stop() автоматично прискорює виконання поточного обчислення",
+      "Тривалий обробник займає потік інтерфейсу та затримує обробку наступних повідомлень",
+      "Interval керує виключно кольором таймера",
+      "Кожен Tick автоматично виконується у власному незалежному потоці"
+    ],
+    "correct": [
+      1
+    ],
+    "why": "Таймер Windows Forms працює через цикл повідомлень інтерфейсу; обробники мають бути короткими, щоб вікно лишалося чутливим.",
+    "page": 3,
+    "sourceName": "14 КомпонентиMaskedTextBox, PictureBox, DateTimePicker, Timer.pdf"
+  }
+]</script>
+<script>
+'use strict';
+const originalQuestions=JSON.parse(document.getElementById('quiz-data').textContent);
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const letter=i=>String.fromCharCode(65+i);
+function shuffledQuestions(items,random=Math.random){return items.map(q=>{const order=q.options.map((_,i)=>i);for(let i=order.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[order[i],order[j]]=[order[j],order[i]];}return {...q,options:order.map(i=>q.options[i]),correct:order.map((old,i)=>q.correct.includes(old)?i:-1).filter(i=>i>=0)};});}
+function assess(items,answers){let total=0,levels={1:0,2:0,3:0};const rows=items.map(q=>{const selected=(answers[q.id]||[]).slice().sort((a,b)=>a-b);const ok=selected.length===q.correct.length&&selected.every((v,i)=>v===q.correct[i]);if(ok){total++;levels[q.level]++;}return {id:q.id,ok,selected};});return {total,levels,rows};}
+let questions=[],answers={},flags=new Set(),current=0,finished=false,mode='question',started=0,ended=0,result=null;
+const levelNames={1:'Легкий рівень',2:'Середній рівень',3:'Складний рівень'};
+function answeredCount(){return questions.filter(q=>(answers[q.id]||[]).length).length;}
+function nav(){const fragment=document.createDocumentFragment();questions.forEach((q,i)=>{const b=document.createElement('button');const answered=(answers[q.id]||[]).length>0;const row=result?.rows[i];b.type='button';b.textContent=q.id;b.className='qnum'+(answered?' answered':'')+(mode==='question'&&i===current?' current':'')+(flags.has(q.id)?' flagged':'')+(finished?(row.ok?' right':' wrong'):'');b.setAttribute('aria-label','Питання '+q.id+(finished?(row.ok?' — правильно':' — неправильно'):answered?' — відповідь обрано':' — без відповіді'));if(mode==='question'&&i===current)b.setAttribute('aria-current','step');b.onclick=()=>showQuestion(i,true);fragment.appendChild(b);});$('nav').replaceChildren(fragment);$('progress').textContent=finished?'Спробу завершено · '+result.total+' / 50':'Відповіли: '+answeredCount()+' / 50';$('finish').classList.toggle('hidden',finished);$('new').classList.toggle('hidden',!finished);}
+function showQuestion(i,focus=false){current=i;mode='question';const q=questions[i],selected=answers[q.id]||[],multiple=q.level===2;const row=finished?result.rows[i]:null;const state=finished?(row.ok?'Правильно':'Неправильно'):(selected.length?'Відповідь збережено':'Відповіді ще немає');
+$('screen').innerHTML=`<div class="question-wrap"><div class="info"><strong>Питання ${q.id}</strong><p id="q-status">${state}</p><p>Балів: ${finished?(row.ok?'1,00':'0,00')+' / ':''}1,00</p><button type="button" id="flag" class="link flag" aria-pressed="${flags.has(q.id)}">${flags.has(q.id)?'⚑ Зняти позначку':'⚐ Позначити питання'}</button></div><div><div class="qbody"><p class="hint">${esc(levelNames[q.level])}</p><fieldset><legend class="question-text" tabindex="-1" id="question-title">${esc(q.text)}</legend><p class="hint">${multiple?'Виберіть одну або кілька відповідей:':'Виберіть одну відповідь:'}</p>${q.options.map((o,j)=>`<label class="option${finished&&q.correct.includes(j)?' correct':''}${finished&&selected.includes(j)&&!q.correct.includes(j)?' incorrect':''}"><input type="${multiple?'checkbox':'radio'}" name="answer" value="${j}" ${selected.includes(j)?'checked':''} ${finished?'disabled':''}><span>${letter(j).toLowerCase()}. ${esc(o)}</span></label>`).join('')}</fieldset>${!finished?'<button id="clear" class="link" type="button">Очистити вибір</button>':''}</div>${finished?`<div class="feedback"><b>Правильна відповідь: ${q.correct.map(j=>letter(j).toLowerCase()).join(', ')}</b><p>${esc(q.why)}</p><small>Джерело: ${esc(q.sourceName)}, с. ${q.page}.</small></div>`:''}</div></div><div class="actions"><button class="btn secondary" id="prev" ${i===0?'disabled':''}>Попередня сторінка</button><button class="btn" id="next">${i<questions.length-1?'Наступна сторінка':finished?'До результатів':'Завершити спробу…'}</button></div>${finished?'<p><button class="link" id="results">Повернутися до результатів</button></p>':''}`;
+$('flag').onclick=()=>{flags.has(q.id)?flags.delete(q.id):flags.add(q.id);$('flag').textContent=flags.has(q.id)?'⚑ Зняти позначку':'⚐ Позначити питання';$('flag').setAttribute('aria-pressed',String(flags.has(q.id)));nav();};
+if(!finished){$('screen').querySelectorAll('input[name="answer"]').forEach(input=>input.onchange=()=>{answers[q.id]=Array.from($('screen').querySelectorAll('input[name="answer"]:checked')).map(x=>Number(x.value)).sort((a,b)=>a-b);$('q-status').textContent=answers[q.id].length?'Відповідь збережено':'Відповіді ще немає';nav();});$('clear').onclick=()=>{answers[q.id]=[];showQuestion(i);};}
+$('prev').onclick=()=>showQuestion(i-1,true);$('next').onclick=()=>i<questions.length-1?showQuestion(i+1,true):finished?showResults():showSummary();if(finished)$('results').onclick=showResults;nav();if(focus)$('question-title').focus();}
+function showSummary(){mode='summary';const missing=50-answeredCount();$('screen').innerHTML=`<h2 tabindex="-1" id="summary-title">Підсумок спроби</h2><p>Відповіді збережено для ${answeredCount()} із 50 питань.</p>${missing?`<div class="alert">Без відповіді: <b>${missing}</b>. Можна повернутися до цих питань перед завершенням.</div>`:''}<table class="summary"><thead><tr><th>Питання</th><th>Статус відповіді</th><th>Позначка</th></tr></thead><tbody>${questions.map((q,i)=>`<tr><td><button class="link summary-question" data-index="${i}">${q.id}</button></td><td>${(answers[q.id]||[]).length?'Відповідь збережено':'Відповіді ще немає'}</td><td>${flags.has(q.id)?'⚑':''}</td></tr>`).join('')}</tbody></table><div class="actions"><button class="btn secondary" id="back">Повернутися до спроби</button><button class="btn" id="send">Надіслати відповіді та завершити</button></div>`;$('screen').querySelectorAll('.summary-question').forEach(b=>b.onclick=()=>showQuestion(Number(b.dataset.index),true));$('back').onclick=()=>showQuestion(current,true);$('send').onclick=()=>{$('confirm-text').textContent=missing?'Без відповіді залишилося '+missing+' із 50 питань. Вони отримають 0 балів.':'Ви відповіли на всі 50 питань.';$('confirm').showModal();};nav();$('summary-title').focus();}
+function showResults(){mode='results';const elapsed=Math.max(1,Math.round((ended-started)/1000));$('screen').innerHTML=`<h2 tabindex="-1" id="results-title">Результати спроби</h2><table class="summary"><tbody><tr><th>Стан</th><td>Завершено</td></tr><tr><th>Витрачено часу</th><td>${Math.floor(elapsed/60)} хв ${elapsed%60} с</td></tr><tr><th>Бали</th><td><span class="score">${result.total} / 50</span></td></tr><tr><th>Результат</th><td>${result.total*2}%</td></tr><tr><th>Легкі питання</th><td>${result.levels[1]} / 20</td></tr><tr><th>Середні питання</th><td>${result.levels[2]} / 20</td></tr><tr><th>Складні питання</th><td>${result.levels[3]} / 10</td></tr></tbody></table><p class="muted">За питання з кількома відповідями нараховується 1 бал лише тоді, коли вибрано всі правильні варіанти без зайвих. Це тренувальний результат, а не офіційна оцінка викладача.</p><div class="actions"><button class="btn" id="review">Переглянути відповіді</button><button class="btn secondary" id="again">Нова спроба</button></div>`;$('review').onclick=()=>showQuestion(0,true);$('again').onclick=()=>$('restart').showModal();nav();$('results-title').focus();}
+function startAttempt(){questions=shuffledQuestions(originalQuestions);answers={};flags=new Set();current=0;finished=false;result=null;started=Date.now();showQuestion(0);}
+$('finish').onclick=showSummary;$('new').onclick=()=>$('restart').showModal();$('cancel').onclick=()=>$('confirm').close();$('submit').onclick=()=>{$('confirm').close();finished=true;ended=Date.now();result=assess(questions,answers);showResults();};$('restart-cancel').onclick=()=>$('restart').close();$('restart-submit').onclick=()=>{$('restart').close();startAttempt();$('question-title').focus();};startAttempt();
+</script></body></html>
